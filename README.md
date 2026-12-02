@@ -20,7 +20,7 @@ The optimal policy turns out to be "always move RIGHT"; the interesting part is 
 ## Run
 
 ```bash
-pip install numpy matplotlib seaborn pandas
+pip install -r requirements.txt
 python mdp.py
 ```
 
